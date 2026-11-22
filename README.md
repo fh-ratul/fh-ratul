@@ -6,57 +6,51 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=Backend+Engineer;TypeScript+%C2%B7+Node.js+%C2%B7+PostgreSQL;REST+APIs+%C2%B7+Data+Modeling+%C2%B7+Payments" alt="Backend Engineer · TypeScript · Node.js · PostgreSQL" />
 </a>
 
-<sub>CSE @ AIUB '27 &nbsp;&nbsp;·&nbsp;&nbsp; SWE Intern @ ALHarih &nbsp;&nbsp;·&nbsp;&nbsp; Dhaka, Bangladesh</sub>
+🎓 CSE @ AIUB '27 &nbsp;&nbsp;|&nbsp;&nbsp; 💼 SWE Intern @ ALHarih &nbsp;&nbsp;|&nbsp;&nbsp; 📍 Dhaka, Bangladesh
 
-<br/><br/>
-
-<a href="https://fh-ratul-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://linkedin.com/in/f-h-ratul"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:ferdoushasan387@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://fh-ratul-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1f6feb?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjkuNSIvPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjEyIiByeD0iNCIgcnk9IjkuNSIvPjxwYXRoIGQ9Ik0yLjUgMTJoMTlNNCA3aDE2TTQgMTdoMTYiLz48L3N2Zz4%3D" alt="Portfolio" /></a>&nbsp;
+<a href="https://linkedin.com/in/f-h-ratul"><img src="https://img.shields.io/badge/LinkedIn-1f6feb?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxyZWN0IHg9IjIuNSIgeT0iOC41IiB3aWR0aD0iNCIgaGVpZ2h0PSIxMyIgcng9IjAuNSIvPjxjaXJjbGUgY3g9IjQuNSIgY3k9IjQuNSIgcj0iMi4zIi8%2BPHBhdGggZD0iTTkgOC41aDMuOHYxLjhoLjA1Yy41NS0xIDEuODUtMi4wNSAzLjgtMi4wNSA0LjA1IDAgNC44NSAyLjY1IDQuODUgNi4xdjcuMTVoLTR2LTYuMzVjMC0xLjUtLjA1LTMuNDUtMi4xLTMuNDUtMi4xIDAtMi40IDEuNjUtMi40IDMuMzV2Ni40NUg5eiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn" /></a>&nbsp;
+<a href="mailto:ferdoushasan387@gmail.com"><img src="https://img.shields.io/badge/Email-1f6feb?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
-<br/>
-
-## About
+## 👋 About
 
 I'm a final-year CSE student at **AIUB** and a software engineering intern at **ALHarih**, where I build backend modules and write automated tests.
 
-I like the unglamorous parts of a system: state transitions, payment webhooks, and schemas that still make sense three features later.
+I like the unglamorous parts of a system: **state transitions, payment webhooks, and schemas that still make sense three features later.**
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-**APIs**<br/>
-<sub>REST services in Express and TypeScript, typed from the database to the response</sub>
+### ⚡ APIs
+REST services in Express and TypeScript, typed from the database all the way to the response.
 
 </td>
 <td width="33%" valign="top">
 
-**Data**<br/>
-<sub>Relational modeling in PostgreSQL with Prisma, designed around real state transitions</sub>
+### 🗄️ Data
+Relational models in PostgreSQL and Prisma, designed around how the business actually moves.
 
 </td>
 <td width="33%" valign="top">
 
-**Payments**<br/>
-<sub>Stripe, bKash and SSLCommerz, confirmed server-side by webhook</sub>
+### 💳 Payments
+Stripe, bKash and SSLCommerz, with every payment confirmed server-side by webhook.
 
 </td>
 </tr>
 </table>
 
-<br/>
-
-## Featured Projects
+## 🚀 Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [RentNest](https://github.com/fh-ratul/RENTNEST_REPO)
-<sub>Full-stack rental marketplace</sub>
+### 🏠 [RentNest](https://github.com/fh-ratul/RENTNEST_REPO)
+**Full-stack rental marketplace**
 
 A single `RentalRequest` entity drives the whole lease lifecycle, from `PENDING` through `APPROVED` and `ACTIVE` to `COMPLETED`. Every screen and every payment reads its state from there.
 
@@ -64,29 +58,27 @@ A single `RentalRequest` entity drives the whole lease lifecycle, from `PENDING`
 - Prisma schema split by domain
 - Backend deployed on Vercel
 
-<sub>`TypeScript` `Express` `Prisma` `PostgreSQL` `Next.js` `Stripe`</sub>
+`TypeScript` `Express` `Prisma` `PostgreSQL` `Next.js` `Stripe`
 
 </td>
 <td width="50%" valign="top">
 
-### [Aegis](https://github.com/fh-ratul/AEGIS_REPO)
-<sub>AI financial advisor with guardrails</sub>
+### 🛡️ [Aegis](https://github.com/fh-ratul/AEGIS_REPO)
+**AI financial advisor with guardrails**
 
 A layered mediation architecture. Every request and response passes through independent layers before anything reaches the user:
 
-- intent checks on what the user is asking
-- financial-safety rules on what can be advised
-- validation of the agent's output
+- Intent checks on what the user is asking
+- Financial-safety rules on what can be advised
+- Validation of the agent's output
 
-<sub>`AI Agents` `LLM Guardrails` `System Design`</sub>
+`AI Agents` `LLM Guardrails` `System Design`
 
 </td>
 </tr>
 </table>
 
-<br/>
-
-## Tech Stack
+## 🧰 Tech Stack
 
 <table>
 <tr>
@@ -119,9 +111,7 @@ A layered mediation architecture. Every request and response passes through inde
 </tr>
 </table>
 
-<br/>
-
-## Journey
+## 🧭 Journey
 
 ```diff
 + 2026.12   Joined ALHarih as a software engineering intern
@@ -129,10 +119,8 @@ A layered mediation architecture. Every request and response passes through inde
 + 2023      Started CSE at AIUB
 ```
 
-<br/>
-
 <div align="center">
 
-<sub>Currently reading <b>System Design Interview</b> by Alex Xu &nbsp;·&nbsp; Open to backend and full-stack roles</sub>
+📖 Currently reading **System Design Interview** by Alex Xu &nbsp;&nbsp;|&nbsp;&nbsp; 🤝 Open to backend and full-stack roles
 
 </div>
