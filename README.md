@@ -1,73 +1,57 @@
-<!-- Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=220&section=header&text=Ferdous%20Hasan%20Ratul&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%7C%20TypeScript%20%C2%B7%20Node.js%20%C2%B7%20PostgreSQL&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Ferdous Hasan Ratul banner" />
+## Ferdous Hasan Ratul
 
-<h1 align="center">Ferdous Hasan Ratul</h1>
-<h3 align="center">Backend Developer · CSE @ AIUB</h3>
+I build backends in TypeScript, Node.js and PostgreSQL. Most of my time goes into the parts users never see: state machines, payment webhooks, and schemas that still make sense three features later.
 
-## About Me
+`CSE @ AIUB, class of 2027` · `SWE Intern @ ALHarih` · `Dhaka, Bangladesh (UTC+6)`
 
-I'm a Computer Science and Engineering student at AIUB (graduating 2027) who builds backend systems with TypeScript and Node.js.
-My work centers on REST APIs, relational data modeling and payment integrations (Stripe, bKash, SSLCommerz).
-I care about code that stays reliable and easy to change as a system grows, not just code that works today.
+---
 
-## Currently
+### Selected work
 
-- 🔨 Taking **RentNest** (rental marketplace) toward production quality
-- 🤖 Building **Aegis**, an AI financial advisor with a layered guardrail architecture
-- 📚 Studying system design and backend internals (databases, OS, networking)
+**[RentNest](https://github.com/fh-ratul/RENTNEST_REPO)** · rental marketplace · `TypeScript` `Express` `Prisma` `PostgreSQL` `Next.js` `Stripe`
 
-## Featured Projects
+The whole product hangs on one entity. A `RentalRequest` moves a lease through its lifecycle, and every screen and payment reads its state from there:
 
-**[RentNest](REPO_LINK)**: a full-stack rental marketplace whose data model is built around a request entity that drives the full lease lifecycle (`Pending → Approved → Active → Completed`), with Stripe payments and a modular Prisma schema. Deployed on Vercel.
-`TypeScript` `Express` `Prisma` `PostgreSQL` `Next.js` `Stripe`
+```mermaid
+stateDiagram-v2
+    direction LR
+    [*] --> PENDING: tenant requests
+    PENDING --> APPROVED: owner approves
+    APPROVED --> ACTIVE: payment confirmed
+    ACTIVE --> COMPLETED: lease ends
+    COMPLETED --> [*]
+```
 
-**[Aegis](REPO_LINK)**: an AI financial advisor built on a layered mediation architecture. Every request and response passes through independent layers that check user intent, enforce financial-safety rules and validate the agent's output.
+Stripe payments are confirmed by webhook rather than trusted from the client. The Prisma schema is split by domain, and the backend is deployed on Vercel. I'm now hardening it toward production quality.
 
-## Skills
+**[Aegis](https://github.com/fh-ratul/AEGIS_REPO)** · AI financial advisor · research prototype
 
-**Languages**
+Every request and response passes through independent layers that check user intent, enforce financial-safety rules and validate the agent's output before anything reaches the user.
 
-<img src="https://skillicons.dev/icons?i=ts,js,cpp,python" alt="Languages" />
-
-**Backend**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,prisma" alt="Backend" />
-
-**Databases**
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" alt="Databases" />
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=nextjs,react,redux,tailwind" alt="Frontend" />
-
-**Tools & Deployment**
-
-<img src="https://skillicons.dev/icons?i=git,github,vercel,vscode,postman" alt="Tools" />
-
-**Payment Gateways**
-
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
-![bKash](https://img.shields.io/badge/bKash-E2136E?style=for-the-badge)
-![SSLCommerz](https://img.shields.io/badge/SSLCommerz-0E4C92?style=for-the-badge)
-
-## GitHub Stats
+---
 
 
+### Changelog
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=fh-ratul&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
+```diff
++ 2026.12  Joined ALHarih as a software engineering intern (backend modules, automated tests)
++ 2026.08  Shipped RentNest v1: full tenant flow, end to end
++ 2023     Started CSE at AIUB
+```
 
+---
 
+### Stack
 
-## Connect
+| | |
+|---|---|
+| **Backend** | Node.js · Express · Prisma · REST |
+| **Data** | PostgreSQL · MySQL · MongoDB · Redis |
+| **Languages** | TypeScript · JavaScript · C++ · Python |
+| **Payments** | Stripe · bKash · SSLCommerz |
+| **Frontend** | Next.js · React · Redux · Tailwind |
+| **Tooling** | Git · Vercel · Postman |
 
-<p align="left">
-  <a href="https://fh-ratul-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/f-h-ratul"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/fh-ratul"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="mailto:ferdoushasan387@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer" width="100%" alt="" />
+[Portfolio](https://fh-ratul-portfolio.vercel.app) · [LinkedIn](https://linkedin.com/in/f-h-ratul) · [Email](mailto:ferdoushasan387@gmail.com)
