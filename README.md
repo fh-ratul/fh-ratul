@@ -6,7 +6,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=Backend+Engineer;TypeScript+%C2%B7+Node.js+%C2%B7+PostgreSQL;REST+APIs+%C2%B7+Data+Modeling+%C2%B7+Payments" alt="Backend Engineer · TypeScript · Node.js · PostgreSQL" />
 </a>
 
-🎓 CSE @ AIUB '27 &nbsp;&nbsp;|&nbsp;&nbsp; 💼 SWE Intern @ ALHarih &nbsp;&nbsp;|&nbsp;&nbsp; 📍 Dhaka, Bangladesh
+💼 SWE Intern @ ALHarih &nbsp;&nbsp;|&nbsp;&nbsp; 📍 Dhaka, Bangladesh
 
 <a href="https://fh-ratul-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1f6feb?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjkuNSIvPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjEyIiByeD0iNCIgcnk9IjkuNSIvPjxwYXRoIGQ9Ik0yLjUgMTJoMTlNNCA3aDE2TTQgMTdoMTYiLz48L3N2Zz4%3D" alt="Portfolio" /></a>&nbsp;
 <a href="https://linkedin.com/in/f-h-ratul"><img src="https://img.shields.io/badge/LinkedIn-1f6feb?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxyZWN0IHg9IjIuNSIgeT0iOC41IiB3aWR0aD0iNCIgaGVpZ2h0PSIxMyIgcng9IjAuNSIvPjxjaXJjbGUgY3g9IjQuNSIgY3k9IjQuNSIgcj0iMi4zIi8%2BPHBhdGggZD0iTTkgOC41aDMuOHYxLjhoLjA1Yy41NS0xIDEuODUtMi4wNSAzLjgtMi4wNSA0LjA1IDAgNC44NSAyLjY1IDQuODUgNi4xdjcuMTVoLTR2LTYuMzVjMC0xLjUtLjA1LTMuNDUtMi4xLTMuNDUtMi4xIDAtMi40IDEuNjUtMi40IDMuMzV2Ni40NUg5eiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn" /></a>&nbsp;
@@ -16,7 +16,7 @@
 
 ## 👋 About
 
-I'm a final-year CSE student at **AIUB** and a software engineering intern at **ALHarih**, where I build backend modules and write automated tests.
+Backend engineer and software engineering intern at **ALHarih**, building backend modules and the automated tests that keep them reliable.
 
 I like the unglamorous parts of a system: **state transitions, payment webhooks, and schemas that still make sense three features later.**
 
@@ -49,8 +49,10 @@ Stripe, bKash and SSLCommerz, with every payment confirmed server-side by webhoo
 <tr>
 <td width="50%" valign="top">
 
-### 🏠 [RentNest](https://github.com/fh-ratul/RENTNEST_REPO)
+### 🏠 [RentNest](https://rent-nest-frontend-virid-six.vercel.app/)
 **Full-stack rental marketplace**
+
+📂 [Backend](https://github.com/fh-ratul/RentNest-backend) &nbsp;·&nbsp; [Frontend](https://github.com/fh-ratul/RentNest-Frontend)
 
 A single `RentalRequest` entity drives the whole lease lifecycle, from `PENDING` through `APPROVED` and `ACTIVE` to `COMPLETED`. Every screen and every payment reads its state from there.
 
@@ -63,8 +65,10 @@ A single `RentalRequest` entity drives the whole lease lifecycle, from `PENDING`
 </td>
 <td width="50%" valign="top">
 
-### 🛡️ [Aegis](https://github.com/fh-ratul/AEGIS_REPO)
+### 🛡️ [Aegis](https://fh-ratul.github.io/aegis-flow/)
 **AI financial advisor with guardrails**
+
+📂 [Repository](https://github.com/fh-ratul/Aegis)
 
 A layered mediation architecture. Every request and response passes through independent layers before anything reaches the user:
 
@@ -116,7 +120,6 @@ A layered mediation architecture. Every request and response passes through inde
 ```diff
 + 2026.12   Joined ALHarih as a software engineering intern
 + 2026.08   Shipped RentNest v1, full tenant flow end to end
-+ 2023      Started CSE at AIUB
 ```
 
 <div align="center">
