@@ -119,9 +119,9 @@ A layered mediation architecture. Every request and response passes through inde
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=fh-ratul&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideNums=8B949E&sideLabels=8B949E&currStreakNum=8B949E&dates=6E7681&stroke=30363D&card_width=720" alt="GitHub contributions and streak" />
+<img src="https://streak-stats.demolab.com?user=fh-ratul&theme=transparent&hide_border=true&hide_current_streak=true&hide_longest_streak=true&sideNums=58A6FF&sideLabels=8B949E&dates=6E7681&card_width=320" alt="Total GitHub contributions" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=fh-ratul&bg_color=00000000&color=8B949E&title_color=8B949E&line=58A6FF&point=58A6FF&area=true&area_color=58A6FF&hide_border=true&custom_title=Contributions%20in%20the%20last%2030%20days" width="100%" alt="Contribution activity graph" />
+<img src="https://ghchart.rshah.org/58A6FF/fh-ratul" width="100%" alt="GitHub contribution heatmap" />
 
 </div>
 
