@@ -118,7 +118,7 @@ A layered mediation architecture. Every request and response passes through inde
 ## 📈 GitHub Activity
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=fh-ratul&theme=transparent&hide_border=true&hide_current_streak=true&hide_longest_streak=true&sideNums=58A6FF&sideLabels=8B949E&dates=6E7681&card_width=320" alt="Total GitHub contributions" />
+  <img src="./assets/contributions.svg" alt="Total, last month and this month GitHub contributions" />
 </div>
 
 ## 🧭 Journey
