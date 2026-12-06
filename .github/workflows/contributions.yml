@@ -2,7 +2,7 @@ name: Update contribution stats
 
 on:
   schedule:
-    - cron: "0 0 * * *"   # every day at 6 AM Dhaka time
+    - cron: "0 * * * *"   # every hour
   workflow_dispatch:       # lets you run it manually from the Actions tab
 
 permissions:
