@@ -118,7 +118,7 @@ A layered mediation architecture. Every request and response passes through inde
 ## 📈 GitHub Activity
 
 <div align="center">
-  <img src="./assets/contributions.svg" alt="Total, last month and this month GitHub contributions" />
+  <img src="./assets/contributions.svg?v=1796823548" alt="Total, last month and this month GitHub contributions" />
 </div>
 
 ## 🧭 Journey

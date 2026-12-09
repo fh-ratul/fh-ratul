@@ -35,6 +35,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/contributions.svg
           git diff --cached --quiet && exit 0
+          # New ?v= on the image link so browsers don't keep showing a cached card.
+          sed -i -E "s#assets/contributions\.svg(\?v=[0-9]+)?#assets/contributions.svg?v=$(date +%s)#" README.md
+          git add README.md
           git commit -m "Update contribution stats"
           git pull --rebase origin main
           git push
