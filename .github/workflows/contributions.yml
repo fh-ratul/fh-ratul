@@ -2,11 +2,19 @@ name: Update contribution stats
 
 on:
   schedule:
-    - cron: "0 * * * *"   # every hour
-  workflow_dispatch:       # lets you run it manually from the Actions tab
+    # Off-peak minutes: GitHub delays or drops runs scheduled at minute 0 under load.
+    - cron: "13,43 * * * *"   # every 30 minutes
+  workflow_dispatch:           # lets you run it manually from the Actions tab
+  push:
+    branches: [main]
+    paths-ignore: ["assets/contributions.svg"]
 
 permissions:
   contents: write
+
+concurrency:
+  group: contributions
+  cancel-in-progress: true
 
 jobs:
   update:
@@ -26,5 +34,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/contributions.svg
-          git diff --cached --quiet || git commit -m "Update contribution stats"
+          git diff --cached --quiet && exit 0
+          git commit -m "Update contribution stats"
+          git pull --rebase origin main
           git push
